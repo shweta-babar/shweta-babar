@@ -7,7 +7,7 @@
 I am an analytical MCA student with a strong foundation in **Mathematics** and a passion for **Data Analytics & Web Development**. I enjoy solving real-world problems using data-driven approaches and building responsive, user-friendly web applications.
 
 - 🎯 Focus: Data Analytics & Full Stack Development  
-- 💡 Strengths: Logical problem-solving, clean code, UI/UX design  
+- 💡 Strengths: Logical problem-solving, clean code  
 - 📊 Skilled in extracting insights using Python & MySQL  
 
 ---
